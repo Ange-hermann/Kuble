@@ -480,7 +480,7 @@ export default function APropos() {
                 fontSize: 'clamp(1.3rem, 2.5vw, 1.8rem)', lineHeight: 1.5,
                 color: COLORS.white, marginBottom: '1.5rem', fontStyle: 'italic',
               }}>
-                "L'Afrique n'a pas besoin de copier personne. Elle a besoin d'outils à la hauteur de son génie. C'est exactement ce que nous construisons, chaque jour."
+                "L'Afrique n'a besoin de copier personne. Elle a besoin d'outils à la hauteur de son génie. C'est exactement ce que nous construisons, chaque jour."
               </p>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
                 <div style={{ width: 40, height: 2, background: COLORS.electric }} />
