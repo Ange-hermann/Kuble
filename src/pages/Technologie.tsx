@@ -404,7 +404,9 @@ export default function Technologie() {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(280px, 100%), 1fr))', gap: '1.5rem' }}>
             {[
               { img: '/mairie.jpeg', title: 'MaMairie', tag: 'React · Mobile · Services publics', link: 'https://mamairieci.netlify.app/' },
-              { img: '/app.png', title: 'Eglise CTF', tag: 'Web · Mobile · Gestion', link: 'https://eglisectf.org/' },
+              { img: '/app.png', title: 'Eglise CTF', tag: 'Web · Mobile · Gestion', link: 'http://ctfchurch.org/' },
+              { img: '/babi-network.png', title: 'Babi Network', tag: 'Web · Communauté · Événements', link: 'https://babi-network.com/' },
+              { img: '/elbomi.jpeg', title: 'EL-BOMI Construction', tag: 'Web · Immobilier · BTP', link: 'https://www.elbomiconstruction.com/' },
             ].map((project, i) => (
               <motion.div
                 key={i}

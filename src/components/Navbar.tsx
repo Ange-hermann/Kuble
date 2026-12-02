@@ -2,7 +2,6 @@ import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, Video, ChevronDown, Globe, Shield, Bot, Cloud, Database } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
-import HoloCube from './HoloCube';
 import { COLORS, FONTS } from '../theme/colors';
 
 const serviceLinks = [
@@ -51,16 +50,13 @@ export default function Navbar() {
       >
         {/* Logo */}
         <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: '8px', textDecoration: 'none' }}>
-          <HoloCube size={48} />
-          <span style={{
-            fontFamily: FONTS.display, fontWeight: 700, fontSize: '1.5rem',
-            letterSpacing: '0.08em', textTransform: 'uppercase',
-            background: `linear-gradient(135deg, ${COLORS.white} 0%, ${COLORS.cyan} 50%, ${COLORS.electric} 100%)`,
-            WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent',
-            filter: `drop-shadow(0 0 8px ${COLORS.cyanGlow})`,
-          }}>
-            Kuble
-          </span>
+          <img
+            src="/logo-kuble-transparent.png"
+            alt="Kuble"
+            style={{
+              height: '50px', width: 'auto', display: 'block',
+            }}
+          />
         </Link>
 
         {/* Desktop links */}

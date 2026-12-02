@@ -4,7 +4,7 @@ import { COLORS, FONTS } from '../theme/colors';
 
 const stats = [
   { value: 50, suffix: '+', label: 'Projets livrés' },
-  { value: 12, suffix: '', label: "Pays d'Afrique servis" },
+  { value: 1, suffix: '', label: "Pays d'Afrique servis" },
   { value: 98, suffix: '%', label: 'Clients satisfaits' },
   { value: 5, suffix: '', label: "Années d'expertise" },
 ];

@@ -11,8 +11,8 @@ import { useCountUp } from '../hooks/useCountUp';
 // ─── Images ───
 const ABOUT_IMG = {
   hero: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
-  founder: '/pdg.jpg',
-  team1: '/pdg.jpg',
+  founder: '/pdg-1.jpg',
+  team1: '/pdg-1.jpg',
   team2: '/N2.jpeg',
 };
 
@@ -554,7 +554,7 @@ export default function APropos() {
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '2rem' }}>
             <AboutStat value={50} suffix="+" label="Projets livrés" delay={0} />
-            <AboutStat value={5} suffix="" label="Pays couverts" delay={0.15} />
+            <AboutStat value={1} suffix="" label="Pays couverts" delay={0.15} />
             <AboutStat value={4} suffix=" ans" label="D'expertise" delay={0.3} />
             <AboutStat value={98} suffix="%" label="Clients satisfaits" delay={0.45} />
           </div>
