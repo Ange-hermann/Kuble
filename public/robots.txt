@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kuble.netlify.app/sitemap.xml
+Sitemap: https://kuble.tech/sitemap.xml
