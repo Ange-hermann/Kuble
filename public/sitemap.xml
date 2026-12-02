@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://kuble.netlify.app/</loc><lastmod>2026-12-02</lastmod><priority>1.0</priority></url>
+  <url><loc>https://kuble.netlify.app/technologie</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kuble.netlify.app/cybersecurite</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kuble.netlify.app/data</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kuble.netlify.app/ia</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kuble.netlify.app/cloud</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kuble.netlify.app/a-propos</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kuble.netlify.app/contact</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kuble.netlify.app/audiovisuel</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kuble.netlify.app/audiovisuel/a-propos</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://kuble.netlify.app/audiovisuel/services</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kuble.netlify.app/audiovisuel/portfolio</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kuble.netlify.app/audiovisuel/blog</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://kuble.netlify.app/audiovisuel/contact</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+</urlset>
